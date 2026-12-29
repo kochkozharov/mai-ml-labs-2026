@@ -1,0 +1,10 @@
+numpy==2.2.6
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.3
+jupyter
+pgmpy==1.0.0
+unlzw3==0.2.3
+networkx
+torch==2.7.1
+scipy
